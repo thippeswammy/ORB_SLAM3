@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 2,
+  "owner": "thippeswammy",
+  "repo": "ORB_SLAM3",
+  "updatedAt": "2026-12-12T14:51:46Z",
+  "items": [
+    {
+      "type": "video",
+      "src": "orb_slam3_gitam_outdoor_loop_timelapse.mp4",
+      "poster": "orb_slam3_gitam_outdoor_loop_timelapse.poster.webp",
+      "title": "ORB-SLAM3 Outdoor Campus Loop \u2014 Live Map & Feature Tracking (5\u00d7)",
+      "width": 960,
+      "height": 540,
+      "duration": 52.38,
+      "hasAudio": false,
+      "speedFactor": 5,
+      "fullAsset": "orb_slam3_gitam_outdoor_loop_full_1x.mp4",
+      "fullDuration": 261.9,
+      "fullSizeBytes": 72707450,
+      "fullUrl": "https://github.com/thippeswammy/ORB_SLAM3/releases/download/portfolio-media/orb_slam3_gitam_outdoor_loop_full_1x.mp4"
+    },
+    {
+      "type": "video",
+      "src": "orb_slam3_gitam_corridor_ros2_timelapse.mp4",
+      "poster": "orb_slam3_gitam_corridor_ros2_timelapse.poster.webp",
+      "title": "ORB-SLAM3 ROS 2 Indoor-to-Outdoor Monocular Mapping (5\u00d7)",
+      "width": 1280,
+      "height": 720,
+      "duration": 51.83,
+      "hasAudio": false,
+      "speedFactor": 5,
+      "fullAsset": "orb_slam3_gitam_corridor_ros2_full_1x.mp4",
+      "fullDuration": 259.09,
+      "fullSizeBytes": 30250204,
+      "fullUrl": "https://github.com/thippeswammy/ORB_SLAM3/releases/download/portfolio-media/orb_slam3_gitam_corridor_ros2_full_1x.mp4"
+    }
+  ]
+}
